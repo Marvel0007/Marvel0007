@@ -31,11 +31,13 @@
 
 # ⚡ Tech Stack
 
+---
+
 <div align="center">
 
 <img
-  src="./assets/tech-stack.gif"
-  alt="Animated Technology Stack"
+  src="./assets/tech-stack.svg"
+  alt="Shivam Shukla — Animated Tech Stack"
   width="900"
 />
 
