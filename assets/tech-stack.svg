@@ -1,0 +1,309 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 340" width="900" height="340" role="img" aria-label="Shivam Shukla Animated Tech Stack">
+  <defs>
+    <linearGradient id="redGlow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#EF4444" stop-opacity="0.1" />
+      <stop offset="50%" stop-color="#EF4444" stop-opacity="1" />
+      <stop offset="100%" stop-color="#EF4444" stop-opacity="0.1" />
+    </linearGradient>
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <style>
+      .mono {
+        font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      }
+      .title {
+        fill: #F0F6FC;
+        font-size: 13px;
+        font-weight: 700;
+        text-anchor: middle;
+      }
+      .sub {
+        fill: #8B949E;
+        font-size: 9.5px;
+        text-anchor: middle;
+      }
+      .card-bg {
+        fill: #161B22;
+        stroke: #262C36;
+        stroke-width: 1.2;
+      }
+
+      /* Staggered card floating wave */
+      @keyframes float {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-4px); }
+      }
+      .f0 { animation: float 3.6s ease-in-out infinite 0.0s; }
+      .f1 { animation: float 3.6s ease-in-out infinite 0.25s; }
+      .f2 { animation: float 3.6s ease-in-out infinite 0.5s; }
+      .f3 { animation: float 3.6s ease-in-out infinite 0.75s; }
+      .f4 { animation: float 3.6s ease-in-out infinite 1.0s; }
+      .f5 { animation: float 3.6s ease-in-out infinite 0.35s; }
+      .f6 { animation: float 3.6s ease-in-out infinite 0.6s; }
+      .f7 { animation: float 3.6s ease-in-out infinite 0.85s; }
+      .f8 { animation: float 3.6s ease-in-out infinite 1.1s; }
+      .f9 { animation: float 3.6s ease-in-out infinite 1.35s; }
+
+      /* Icon action animations */
+      @keyframes spin {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+      @keyframes spinSlow {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+      @keyframes pulse {
+        0%, 100% { transform: scale(1); opacity: 0.85; }
+        50% { transform: scale(1.12); opacity: 1; }
+      }
+      @keyframes sway {
+        0%, 100% { transform: rotate(-7deg); }
+        50% { transform: rotate(7deg); }
+      }
+      @keyframes slideR {
+        0%, 100% { transform: translateX(-5px); opacity: 0.45; }
+        50% { transform: translateX(5px); opacity: 1; }
+      }
+      @keyframes slideL {
+        0%, 100% { transform: translateX(5px); opacity: 0.45; }
+        50% { transform: translateX(-5px); opacity: 1; }
+      }
+      @keyframes rock {
+        0%, 100% { transform: rotate(-5deg) scale(1); }
+        50% { transform: rotate(5deg) scale(1.06); }
+      }
+      @keyframes blink {
+        0%, 48% { opacity: 1; }
+        50%, 100% { opacity: 0.15; }
+      }
+      @keyframes wavePulse {
+        0% { transform: scale(0.8); opacity: 0.9; }
+        100% { transform: scale(1.45); opacity: 0; }
+      }
+      @keyframes barGlow {
+        0%, 100% { opacity: 0.35; }
+        50% { opacity: 1; }
+      }
+
+      .spin { animation: spin 7s linear infinite; }
+      .spin-slow { animation: spinSlow 5s linear infinite; }
+      .pulse { animation: pulse 2.2s ease-in-out infinite; }
+      .pulse-d { animation: pulse 2.2s ease-in-out infinite 0.7s; }
+      .sway { animation: sway 2.8s ease-in-out infinite; }
+      .slide-r { animation: slideR 1.8s ease-in-out infinite; }
+      .slide-l { animation: slideL 1.8s ease-in-out infinite; }
+      .rock { animation: rock 2.6s ease-in-out infinite; }
+      .blink { animation: blink 1.1s steps(1) infinite; }
+      .wave { animation: wavePulse 2.2s ease-out infinite; }
+      .glow-bar { animation: barGlow 3s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  
+  <rect x="8" y="8" width="884" height="324" rx="16" fill="#0D1117" stroke="#21262D" stroke-width="1.5" />
+  <rect x="140" y="8" width="620" height="2" rx="1" fill="url(#redGlow)" class="glow-bar" />
+
+  
+  <circle cx="32" cy="30" r="5" fill="#EF4444" />
+  <circle cx="50" cy="30" r="5" fill="#F59E0B" />
+  <circle cx="68" cy="30" r="5" fill="#22C55E" />
+  <text x="88" y="34" class="mono" fill="#8B949E" font-size="11.5">~/shivam-shukla/stack --active</text>
+  <g transform="translate(808, 30)">
+    <circle cx="0" cy="0" r="4" fill="#EF4444" class="pulse" filter="url(#softGlow)" />
+    <text x="10" y="4" class="mono" fill="#EF4444" font-size="10.5" font-weight="700">ONLINE</text>
+  </g>
+  <line x1="24" y1="48" x2="876" y2="48" stroke="#21262D" stroke-width="1" />
+
+  
+
+  
+  <g transform="translate(35, 66)">
+    <g class="f0">
+      <rect width="154" height="112" rx="12" class="card-bg" />
+      <rect x="37" y="0" width="80" height="2" rx="1" fill="#EF4444" class="glow-bar" />
+      <g transform="translate(77, 42)">
+        <circle cx="0" cy="0" r="18" fill="#0D1117" stroke="#F0F6FC" stroke-width="1.8" />
+        <path d="M-7,8 L-7,-8 L9,11 M7,-8 L7,3" fill="none" stroke="#F0F6FC" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+        <g class="spin-slow">
+          <circle cx="0" cy="-18" r="3" fill="#EF4444" filter="url(#softGlow)" />
+        </g>
+      </g>
+      <text x="77" y="84" class="mono title">Next.js</text>
+      <text x="77" y="100" class="mono sub">Full-Stack • SSR</text>
+    </g>
+  </g>
+
+  
+  <g transform="translate(204, 66)">
+    <g class="f1">
+      <rect width="154" height="112" rx="12" class="card-bg" />
+      <rect x="37" y="0" width="80" height="2" rx="1" fill="#EF4444" class="glow-bar" />
+      <g transform="translate(77, 42)">
+        <g class="spin">
+          <ellipse cx="0" cy="0" rx="20" ry="7.5" fill="none" stroke="#61DAFB" stroke-width="1.6" />
+          <ellipse cx="0" cy="0" rx="20" ry="7.5" fill="none" stroke="#61DAFB" stroke-width="1.6" transform="rotate(60)" />
+          <ellipse cx="0" cy="0" rx="20" ry="7.5" fill="none" stroke="#61DAFB" stroke-width="1.6" transform="rotate(120)" />
+        </g>
+        <circle cx="0" cy="0" r="3.5" fill="#EF4444" class="pulse" filter="url(#softGlow)" />
+      </g>
+      <text x="77" y="84" class="mono title">React</text>
+      <text x="77" y="100" class="mono sub">UI Architecture</text>
+    </g>
+  </g>
+
+  
+  <g transform="translate(373, 66)">
+    <g class="f2">
+      <rect width="154" height="112" rx="12" class="card-bg" />
+      <rect x="37" y="0" width="80" height="2" rx="1" fill="#EF4444" class="glow-bar" />
+      <g transform="translate(77, 42)">
+        <g class="pulse">
+          <polygon points="0,-20 17.3,-10 17.3,10 0,20 -17.3,10 -17.3,-10" fill="#12261E" stroke="#3C873A" stroke-width="2" />
+          <text x="0" y="4.5" class="mono" fill="#68A063" font-size="11" font-weight="700" text-anchor="middle">JS</text>
+        </g>
+      </g>
+      <text x="77" y="84" class="mono title">Node.js</text>
+      <text x="77" y="100" class="mono sub">Backend Runtime</text>
+    </g>
+  </g>
+
+  
+  <g transform="translate(542, 66)">
+    <g class="f3">
+      <rect width="154" height="112" rx="12" class="card-bg" />
+      <rect x="37" y="0" width="80" height="2" rx="1" fill="#EF4444" class="glow-bar" />
+      <g transform="translate(77, 42)">
+        <ellipse cx="0" cy="17" rx="13" ry="3" fill="none" stroke="#47A248" stroke-width="1.2" opacity="0.5" />
+        <g class="sway">
+          <path d="M0,-20 C10,-10 10,6 0,15 C-10,6 -10,-10 0,-20 Z" fill="#47A248" />
+          <line x1="0" y1="-15" x2="0" y2="18" stroke="#0D1117" stroke-width="1.6" stroke-linecap="round" />
+        </g>
+      </g>
+      <text x="77" y="84" class="mono title">MongoDB</text>
+      <text x="77" y="100" class="mono sub">NoSQL Database</text>
+    </g>
+  </g>
+
+  
+  <g transform="translate(711, 66)">
+    <g class="f4">
+      <rect width="154" height="112" rx="12" class="card-bg" />
+      <rect x="37" y="0" width="80" height="2" rx="1" fill="#EF4444" class="glow-bar" />
+      <g transform="translate(77, 42)">
+        <text x="-18" y="6" class="mono" fill="#F0F6FC" font-size="20" font-weight="700" text-anchor="middle">{</text>
+        <text x="18" y="6" class="mono" fill="#F0F6FC" font-size="20" font-weight="700" text-anchor="middle">}</text>
+        <g class="slide-r">
+          <line x1="-8" y1="-5" x2="8" y2="-5" stroke="#EF4444" stroke-width="2" stroke-linecap="round" />
+          <polyline points="4,-9 8,-5 4,-1" fill="none" stroke="#EF4444" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+        </g>
+        <g class="slide-l">
+          <line x1="8" y1="6" x2="-8" y2="6" stroke="#38BDF8" stroke-width="2" stroke-linecap="round" />
+          <polyline points="-4,2 -8,6 -4,10" fill="none" stroke="#38BDF8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+        </g>
+      </g>
+      <text x="77" y="84" class="mono title">REST APIs</text>
+      <text x="77" y="100" class="mono sub">Express • Scalable</text>
+    </g>
+  </g>
+
+  
+
+  
+  <g transform="translate(35, 194)">
+    <g class="f5">
+      <rect width="154" height="112" rx="12" class="card-bg" />
+      <rect x="37" y="0" width="80" height="2" rx="1" fill="#EF4444" class="glow-bar" />
+      <g transform="translate(77, 42)">
+        
+        <line x1="-16" y1="-10" x2="0" y2="-13" stroke="#EF4444" stroke-width="1.3" opacity="0.65" />
+        <line x1="-16" y1="-10" x2="0" y2="12" stroke="#EF4444" stroke-width="1.3" opacity="0.45" />
+        <line x1="-16" y1="10" x2="0" y2="-13" stroke="#EF4444" stroke-width="1.3" opacity="0.45" />
+        <line x1="-16" y1="10" x2="0" y2="12" stroke="#EF4444" stroke-width="1.3" opacity="0.65" />
+        <line x1="0" y1="-13" x2="17" y2="0" stroke="#F0F6FC" stroke-width="1.4" opacity="0.75" />
+        <line x1="0" y1="12" x2="17" y2="0" stroke="#F0F6FC" stroke-width="1.4" opacity="0.75" />
+        
+        <g class="pulse">
+          <circle cx="-16" cy="-10" r="3.5" fill="#EF4444" filter="url(#softGlow)" />
+          <circle cx="-16" cy="10" r="3.5" fill="#EF4444" filter="url(#softGlow)" />
+        </g>
+        <g class="pulse-d">
+          <circle cx="0" cy="-13" r="3.8" fill="#F0F6FC" />
+          <circle cx="0" cy="12" r="3.8" fill="#F0F6FC" />
+          <circle cx="17" cy="0" r="4.5" fill="#EF4444" filter="url(#softGlow)" />
+        </g>
+      </g>
+      <text x="77" y="84" class="mono title">AI / ML</text>
+      <text x="77" y="100" class="mono sub">AI-Powered Apps</text>
+    </g>
+  </g>
+
+  
+  <g transform="translate(204, 194)">
+    <g class="f6">
+      <rect width="154" height="112" rx="12" class="card-bg" />
+      <rect x="37" y="0" width="80" height="2" rx="1" fill="#EF4444" class="glow-bar" />
+      <g transform="translate(77, 42)">
+        <g class="rock">
+          <rect x="-15" y="-16" width="22" height="16" rx="6" fill="#3776AB" />
+          <circle cx="-8" cy="-11" r="2" fill="#0D1117" />
+          <rect x="-7" y="0" width="22" height="16" rx="6" fill="#FFD43B" />
+          <circle cx="8" cy="11" r="2" fill="#0D1117" />
+        </g>
+      </g>
+      <text x="77" y="84" class="mono title">Python</text>
+      <text x="77" y="100" class="mono sub">AI • Automation</text>
+    </g>
+  </g>
+
+  
+  <g transform="translate(373, 194)">
+    <g class="f7">
+      <rect width="154" height="112" rx="12" class="card-bg" />
+      <rect x="37" y="0" width="80" height="2" rx="1" fill="#EF4444" class="glow-bar" />
+      <g transform="translate(77, 42)">
+        <g class="pulse">
+          <rect x="-17" y="-17" width="34" height="34" rx="7" fill="#3178C6" />
+          <path d="M2,-17 L10,-17 Q17,-17 17,-10 L17,17 L2,17 Z" fill="#F7DF1E" opacity="0.22" />
+          <text x="0" y="6" class="mono" fill="#FFFFFF" font-size="14" font-weight="700" text-anchor="middle">TS</text>
+        </g>
+      </g>
+      <text x="77" y="84" class="mono title">JS / TS</text>
+      <text x="77" y="100" class="mono sub">Type-Safe Web</text>
+    </g>
+  </g>
+
+  
+  <g transform="translate(542, 194)">
+    <g class="f8">
+      <rect width="154" height="112" rx="12" class="card-bg" />
+      <rect x="37" y="0" width="80" height="2" rx="1" fill="#EF4444" class="glow-bar" />
+      <g transform="translate(77, 42)">
+        <rect x="-21" y="-15" width="42" height="30" rx="6" fill="#0D1117" stroke="#00599C" stroke-width="1.8" />
+        <text x="-4" y="5" class="mono" fill="#659AD2" font-size="13" font-weight="700" text-anchor="middle">C++</text>
+        <rect x="11" y="-6" width="4" height="12" rx="1" fill="#EF4444" class="blink" />
+      </g>
+      <text x="77" y="84" class="mono title">C++ / DSA</text>
+      <text x="77" y="100" class="mono sub">LeetCode • CF</text>
+    </g>
+  </g>
+
+  
+  <g transform="translate(711, 194)">
+    <g class="f9">
+      <rect width="154" height="112" rx="12" class="card-bg" />
+      <rect x="37" y="0" width="80" height="2" rx="1" fill="#EF4444" class="glow-bar" />
+      <g transform="translate(77, 42)">
+        <circle cx="0" cy="2" r="16" fill="none" stroke="#EF4444" stroke-width="1.5" class="wave" />
+        <polygon points="0,-16 18,14 -18,14" fill="#F0F6FC" />
+      </g>
+      <text x="77" y="84" class="mono title">Vercel • Git</text>
+      <text x="77" y="100" class="mono sub">CI/CD • Deploy</text>
+    </g>
+  </g>
+</svg>
